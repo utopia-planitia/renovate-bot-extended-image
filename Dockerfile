@@ -21,7 +21,7 @@ RUN set -eux; \
     go install -ldflags '-s -w' "github.com/utopia-planitia/chart-prettier@${CHART_PRETTIER_VERSION:?}"
 
 # renovate
-FROM docker.io/renovate/renovate:45.60.5-full@sha256:86aefddc771ee28c3241d510ab27c3a9cc23edb9fa6c4f62775cca2445eedd9a
+FROM docker.io/renovate/renovate:45.60.8-full@sha256:74b1f78d96ebdbb3067d79e35d83651cd3fbbb5d1773984e6fb31ef60179878b
 SHELL [ "/bin/bash", "-o", "pipefail", "-c" ]
 
 # assert that the IDs of the base image's user did not change
